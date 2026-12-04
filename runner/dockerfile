@@ -31,6 +31,7 @@ RUN . /etc/os-release && \
     npm \
     gettext-base \
     libatomic1 \
+    jq \
     iptables \
     fuse-overlayfs \
     && install -m 0755 -d /etc/apt/keyrings \
