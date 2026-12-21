@@ -31,6 +31,7 @@ RUN . /etc/os-release && \
     npm \
     gettext-base \
     libatomic1 \
+    iputils-ping \
     jq \
     iptables \
     fuse-overlayfs \
