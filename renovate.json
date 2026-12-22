@@ -10,8 +10,9 @@
    {
      "customType": "regex",
      "managerFilePatterns": [
-       "(^|/)dockerfile$"
-    ],
+       "/(^|/)dockerfile$/",
+       "/(^|/)Dockerfile$/"
+     ],
      "matchStrings": [
        "# renovate: datasource=(?<datasource>.*?) depName=(?<depName>.*?)\\nARG RUNNER_VERSION=(?<currentValue>.*)"
      ]
@@ -19,7 +20,7 @@
    {
       "customType": "regex",
       "managerFilePatterns": [
-        "(^|/)VERSION$"
+        "/(^|/)VERSION$/"
       ],
       "matchStrings": [
         "v(?<currentValue>\\d+\\.\\d+\\.\\d+)"
