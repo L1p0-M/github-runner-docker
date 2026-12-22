@@ -52,7 +52,7 @@ RUN useradd -m -s /bin/bash runner && \
 
 
 # renovate: datasource=github-releases depName=actions/runner
-ARG RUNNER_VERSION=2.337.0
+ARG RUNNER_VERSION=2.339.1
 ENV RUNNER_VERSION=${RUNNER_VERSION}
 
 ENV PYTHONUNBUFFERED=1
