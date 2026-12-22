@@ -4,22 +4,22 @@
   "enabledManagers": [
       "dockerfile",
       "github-actions",
-      "custom.regex",
+      "custom.regex"
   ],
   "customManagers": [
    {
      "customType": "regex",
      "managerFilePatterns": [
-     "/^dockerfile$/"
+       "(^|/)dockerfile$"
     ],
      "matchStrings": [
        "# renovate: datasource=(?<datasource>.*?) depName=(?<depName>.*?)\\nARG RUNNER_VERSION=(?<currentValue>.*)"
-     ],
+     ]
    },
    {
       "customType": "regex",
       "managerFilePatterns": [
-        "/^VERSION$/"
+        "(^|/)VERSION$"
       ],
       "matchStrings": [
         "v(?<currentValue>\\d+\\.\\d+\\.\\d+)"
@@ -34,6 +34,6 @@
       "matchPackageNames": ["actions/runner"],
       "groupName": "Runner",
       "commitMessageTopic": "Runner: {{{depName}}}"
-    },
+    }
   ]
 }
